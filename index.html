@@ -4,117 +4,206 @@
 <meta charset="UTF-8">
 <title>Tanushree Chakrabarty | AI Engineer</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <style>
+*{box-sizing:border-box}
 body{
   margin:0;
-  font-family:Arial, sans-serif;
-  background:#050510;
+  font-family:'Segoe UI',sans-serif;
   color:#fff;
+  background:radial-gradient(circle at top,#1a1f6b,#050510);
+  overflow-x:hidden;
 }
-section{
-  padding:80px 10%;
-}
+
 .hero{
   height:100vh;
   display:flex;
-  flex-direction:column;
+  align-items:center;
   justify-content:center;
+  text-align:center;
+  position:relative;
 }
+
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(120deg,#6c7bff33,#00f7ff22);
+  animation:move 6s infinite alternate;
+}
+
+@keyframes move{
+  from{transform:translateX(-40px)}
+  to{transform:translateX(40px)}
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+}
+
 .hero h1{
-  font-size:3rem;
+  font-size:3.5rem;
+  margin-bottom:10px;
 }
+
 .hero p{
+  font-size:1.3rem;
   color:#9aa4ff;
-  font-size:1.2rem;
 }
-.cards{
+
+section{
+  padding:90px 8%;
+}
+
+h2{
+  font-size:2.2rem;
+  margin-bottom:40px;
+}
+
+.grid{
   display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-  gap:20px;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:30px;
 }
+
 .card{
-  background:#0f1225;
-  padding:20px;
-  border-radius:12px;
-  transition:transform 0.3s, box-shadow 0.3s;
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(14px);
+  border-radius:18px;
+  padding:25px;
+  transition:0.4s;
+  transform-style:preserve-3d;
 }
+
 .card:hover{
-  transform:translateY(-8px);
-  box-shadow:0 0 20px #6c7bff;
+  box-shadow:0 0 40px #6c7bff;
 }
-a{color:#6c7bff;text-decoration:none}
-footer{text-align:center;padding:30px;color:#777}
+
+.card h3{
+  color:#6c7bff;
+}
+
+a{
+  color:#6c7bff;
+  text-decoration:none;
+}
+
+.timeline{
+  border-left:2px solid #6c7bff;
+  padding-left:25px;
+}
+
+.timeline div{
+  margin-bottom:30px;
+}
+
+footer{
+  text-align:center;
+  padding:40px;
+  color:#aaa;
+}
+
+/* 3D tilt */
+.tilt{
+  perspective:800px;
+}
 </style>
 </head>
 
 <body>
 
-<section class="hero">
-  <h1>Tanushree Chakrabarty</h1>
-  <p>AI Engineer | Backend Engineer Intern</p>
-  <p>Learnaholic • Problem Solver • Innovator</p>
-  <p><a href="https://github.com/tanushreechakrabarty30-debug">GitHub</a></p>
-</section>
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-content">
+    <h1>Tanushree Chakrabarty</h1>
+    <p>AI Engineer • Backend Engineer Intern</p>
+    <p>Learnaholic | Builder | Problem Solver</p>
+    <p><a href="https://github.com/tanushreechakrabarty30-debug">GitHub ↗</a></p>
+  </div>
+</div>
 
+<!-- ABOUT -->
 <section>
-<h2>About Me</h2>
+<h2>My Story</h2>
 <p>
-I am a B.Tech student in Artificial Intelligence & Data Science who enjoys
-understanding problems deeply and building real-world solutions.
-I strongly believe in learning through challenges and continuous growth.
+I am a B.Tech student in Artificial Intelligence & Data Science who believes
+that transformation comes from challenges. I enjoy understanding systems deeply
+and building solutions that solve real-world problems.
 </p>
 </section>
 
+<!-- SKILLS -->
 <section>
 <h2>Skills</h2>
-<div class="cards">
-<div class="card">Python</div>
-<div class="card">MySQL</div>
-<div class="card">JavaScript</div>
-<div class="card">Node.js</div>
-<div class="card">AI / ML</div>
-<div class="card">Git & GitHub</div>
+<div class="grid tilt">
+  <div class="card">Python</div>
+  <div class="card">MySQL</div>
+  <div class="card">JavaScript</div>
+  <div class="card">Node.js</div>
+  <div class="card">AI / Machine Learning</div>
+  <div class="card">Git & GitHub</div>
 </div>
 </section>
 
+<!-- PROJECTS -->
 <section>
 <h2>Projects & Achievements</h2>
-<div class="cards">
-<div class="card">
-<b>Healthcare Startup Project</b><br>
-Jain College Hackathon – 3rd Position
-</div>
-<div class="card">
-<b>HENNGE Backend Recursion Challenge</b><br>
-Successfully Completed
-</div>
-<div class="card">
-<b>Google Gemini Hackathon</b><br>
-Participant (Result Awaited)
-</div>
-<div class="card">
-<b>Microsoft Hackathon</b><br>
-Participant (Result Awaited)
-</div>
-<div class="card">
-<b>Internship – G Mart Pvt Ltd</b><br>
-Industry Exposure
-</div>
+<div class="grid tilt">
+  <div class="card">
+    <h3>Healthcare Startup</h3>
+    Jain College Hackathon – 3rd Position
+  </div>
+  <div class="card">
+    <h3>HENNGE Backend Challenge</h3>
+    Recursion • Security • Auth
+  </div>
+  <div class="card">
+    <h3>Google Gemini Hackathon</h3>
+    AI Innovation • Participant
+  </div>
+  <div class="card">
+    <h3>Microsoft Hackathon</h3>
+    Real-world problem solving
+  </div>
+  <div class="card">
+    <h3>Internship – G Mart</h3>
+    Industry Experience
+  </div>
 </div>
 </section>
 
+<!-- LEARNAHOLIC -->
 <section>
 <h2>Learnaholic Mindset</h2>
 <p>
-I actively seek challenges that push me out of my comfort zone.
-Whether it is backend security, AI-based solutions, or hackathons,
-I grow by building and learning continuously.
+I continuously challenge myself through hackathons, backend challenges,
+and emerging AI technologies. I believe growth comes from curiosity,
+experimentation, and persistence.
 </p>
 </section>
 
 <footer>
 © 2026 Tanushree Chakrabarty
 </footer>
+
+<script>
+document.querySelectorAll('.tilt').forEach(container=>{
+  container.addEventListener('mousemove',e=>{
+    const rect=container.getBoundingClientRect()
+    const x=e.clientX-rect.left
+    const y=e.clientY-rect.top
+    const midX=rect.width/2
+    const midY=rect.height/2
+    const rotateX=-(y-midY)/20
+    const rotateY=(x-midX)/20
+    container.style.transform=`rotateX(${rotateX}deg) rotateY(${rotateY}deg)`
+  })
+  container.addEventListener('mouseleave',()=>{
+    container.style.transform='rotateX(0) rotateY(0)'
+  })
+})
+</script>
 
 </body>
 </html>
